@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:black;
+    color: #fff;
+}
+#create-heading{
+    text-shadow: 0px -18px 2px white ;
+}
+.inputs{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    column-gap: 8px;
+}
+.form-control{
+    background-color: rgb(46 52 57);
+    color: white;
+}
+.form-control:focus{
+        background-color: rgb(46 52 57);
+        color: white;
+    }
+.form-control::placeholder{
+    color: white;
+}
+.input2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 8px;
+}
+.mybutton{
+text-align: center;
+}
+.button{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    column-gap: 8px;
+}
+.ahmed{
+    color: #e97c7c;
+}
